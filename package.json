@@ -1,0 +1,39 @@
+{
+  "name": "leave-management-cds",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@sap/cds-dk": "^9.7.2"
+  },
+  "cds": {
+    "requires": {
+      "auth": {
+        "kind": "mocked",
+        "users": {
+          "ram": {
+            "password": "ram",
+            "roles": [
+              "EMPLOYEE"
+            ]
+          },
+          "hari": {
+            "password": "hari",
+            "roles": [
+              "EMPLOYEE"
+            ]
+          },
+          "sita": {
+            "password": "sita",
+            "roles": [
+              "MANAGER",
+              "EMPLOYEE"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "sapux": [
+    "app/employee-ui",
+    "app/manager-ui"
+  ]
+}

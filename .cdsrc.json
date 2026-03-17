@@ -1,0 +1,15 @@
+{
+  "requires": {
+    "auth": {
+      "kind": "mocked",
+      "users": {
+        "ram":  { "password": "ram",  "roles": ["EMPLOYEE"] },
+        "hari": { "password": "hari", "roles": ["EMPLOYEE"] },
+        "sita": { "password": "sita", "roles": ["MANAGER",  "EMPLOYEE"] }
+      }
+    }
+  },
+  "features": {
+    "fiori_preview": true
+  }
+}

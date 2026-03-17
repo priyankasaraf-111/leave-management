@@ -1,0 +1,30 @@
+---
+spring:
+  config.activate.on-profile: default
+  sql:
+    init:
+      platform: h2
+
+server:
+  port: 8080
+
+cds:
+  data-source:
+    auto-config:
+      enabled: false
+
+  security:
+    authentication:
+      mode: mock
+
+    mock:
+      users:
+        ram:
+          password: ram
+          roles: [EMPLOYEE]
+        hari:
+          password: hari
+          roles: [EMPLOYEE]
+        sita:
+          password: sita
+          roles: [MANAGER]
